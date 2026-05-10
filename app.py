@@ -1,3 +1,9 @@
+import collections
+import collections.abc
+collections.Mapping = collections.abc.Mapping
+collections.Callable = collections.abc.Callable
+collections.MutableMapping = collections.abc.MutableMapping
+
 import streamlit as st
 import requests
 import pandas as pd
